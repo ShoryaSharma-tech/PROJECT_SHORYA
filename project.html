@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Yomato Clone</title>
+  <link rel="stylesheet" href="project.css"/>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <h1>🍽️ Yomato</h1>
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Offers</a>
+      <a href="#">Help</a>
+      <button onclick="alert('Login feature coming soon!')">Login</button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Hungry? We Got You! 🍴</h2>
+    <p>Order food from the best restaurants near you</p>
+
+    <div class="search-box">
+      <input id="searchInput" type="text" placeholder="Search food or restaurants..." />
+      <button onclick="handleSearch()">Search</button>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="categories">
+    <h2>What's on your mind?</h2>
+    <div id="categoryContainer" class="category-list"></div>
+    <p id="filterText"></p>
+  </section>
+
+  <!-- Restaurants -->
+  <section class="restaurants">
+    <h2>Top Restaurants Near You</h2>
+    <div id="restaurantContainer" class="grid"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Made by a college student - Yomato © 2026</p>
+    <p>This is a clone project for learning purposes only.</p>
+  </footer>
+
+  <script src="project.jsx"></script>
+</body>
+</html>
